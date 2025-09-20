@@ -1,0 +1,80 @@
+{
+  "title": "Brand Partnership Proposal: EcoBrand x TechCorp",
+  "theme": "modern-green",
+  "slides": [
+    {
+      "title": "Partnership Overview",
+      "layout": "grid",
+      "cards": [
+        {
+          "title": "Our Brands",
+          "bullet_points": [
+            "EcoBrand: Sustainable products",
+            "TechCorp: Innovative tech",
+            "Synergy potential"
+          ],
+          "image_keywords": "brand logos partnership",
+          "icon": "🤝"
+        },
+        {
+          "title": "Goals",
+          "bullet_points": [
+            "Increase market reach",
+            "Co-create products",
+            "Shared marketing"
+          ],
+          "image_keywords": "business goals chart",
+          "icon": "🎯"
+        },
+        {
+          "title": "Benefits",
+          "bullet_points": [
+            "Revenue growth",
+            "Brand exposure",
+            "Innovation boost"
+          ],
+          "image_keywords": "benefits icons",
+          "icon": "📈"
+        }
+      ]
+    },
+    {
+      "title": "Implementation Steps",
+      "layout": "process",
+      "cards": [
+        {
+          "title": "Initial Meeting",
+          "bullet_points": [
+            "Discuss terms",
+            "Align visions"
+          ],
+          "image_keywords": "meeting discussion table",
+          "icon": "🗣️"
+        },
+        {
+          "title": "Development Phase",
+          "bullet_points": [
+            "Joint product design",
+            "Testing prototypes"
+          ],
+          "image_keywords": "product development lab",
+          "icon": "🛠️"
+        },
+        {
+          "title": "Launch & Monitor",
+          "bullet_points": [
+            "Market rollout",
+            "Performance tracking"
+          ],
+          "image_keywords": "launch event monitoring",
+          "icon": "🚀"
+        }
+      ]
+    },
+    {
+      "title": "Next Steps",
+      "layout": "title_only",
+      "subtitle": "Let's collaborate for success!"
+    }
+  ]
+}

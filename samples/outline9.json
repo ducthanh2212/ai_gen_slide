@@ -1,0 +1,61 @@
+{
+  "title": "Travel Guide: Exotic Asia Adventures",
+  "theme": "modern-waves-yellow",
+  "slides": [
+    {
+      "title": "Adventure Awaits",
+      "layout": "title_only",
+      "subtitle": "Discover hidden gems!"
+    },
+    {
+      "title": "Top Destinations",
+      "layout": "hero",
+      "subtitle": "Must-visit spots",
+      "cards": [
+        {
+          "title": "Thailand Beaches",
+          "bullet_points": [
+            "Crystal waters",
+            "Island hopping",
+            "Local cuisine"
+          ],
+          "image_keywords": "tropical beach sunset palm trees vibrant",
+          "icon": "🏖️"
+        }
+      ]
+    },
+    {
+      "title": "Itinerary Planning",
+      "layout": "process",
+      "cards": [
+        {
+          "title": "Day 1-3",
+          "bullet_points": [
+            "Arrival & exploration",
+            "Cultural tours"
+          ],
+          "image_keywords": "travel map itinerary illustrated path",
+          "icon": "🗺️"
+        },
+        {
+          "title": "Day 4-7",
+          "bullet_points": [
+            "Adventure activities",
+            "Relaxation time"
+          ],
+          "image_keywords": "hiking trail mountain scenic view epic",
+          "icon": "🥾"
+        },
+        {
+          "title": "Departure",
+          "bullet_points": [
+            "Souvenirs shopping",
+            "Reflection journal"
+          ],
+          "image_keywords": "airport departure sunset plane",
+          "icon": "✈️"
+        }
+      ]
+    }
+  ]
+}

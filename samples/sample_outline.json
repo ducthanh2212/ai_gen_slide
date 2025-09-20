@@ -1,0 +1,157 @@
+{
+  "title": "Mẹo Tiết Kiệm Điện Năng Hiệu Quả",
+  "theme": "modern-blue",
+  "slides": [
+    {
+      "title": "Tại Sao Cần Tiết Kiệm Điện?",
+      "layout": "hero",
+      "subtitle": "Lợi ích to lớn từ việc sử dụng điện năng hiệu quả",
+      "cards": [
+        {
+          "title": "Tầm Quan Trọng",
+          "bullet_points": [
+            "Giảm chi phí sinh hoạt hàng tháng",
+            "Bảo vệ môi trường sống",
+            "Tiết kiệm tài nguyên thiên nhiên",
+            "Nâng cao ý thức cộng đồng"
+          ],
+          "image_keywords": "energy saving environment green",
+          "icon": "🌱"
+        }
+      ]
+    },
+    {
+      "title": "Lợi Ích Cụ Thể Của Tiết Kiệm Điện",
+      "layout": "grid",
+      "cards": [
+        {
+          "title": "Tiết Kiệm Chi Phí",
+          "bullet_points": [
+            "Giảm 20-30% hóa đơn điện",
+            "Tiết kiệm ngân sách gia đình",
+            "Đầu tư thiết bị tiết kiệm"
+          ],
+          "image_keywords": "money savings bills calculator",
+          "icon": "💰"
+        },
+        {
+          "title": "Bảo Vệ Môi Trường",
+          "bullet_points": [
+            "Giảm phát thải CO2",
+            "Bảo vệ tài nguyên thiên nhiên",
+            "Góp phần chống biến đổi khí hậu"
+          ],
+          "image_keywords": "green earth environment nature",
+          "icon": "🌍"
+        },
+        {
+          "title": "Nâng Cao Ý Thức",
+          "bullet_points": [
+            "Giáo dục thế hệ trẻ",
+            "Xây dựng thói quen tốt",
+            "Lan tỏa cộng đồng"
+          ],
+          "image_keywords": "education awareness community",
+          "icon": "🧠"
+        },
+        {
+          "title": "An Toàn Điện",
+          "bullet_points": [
+            "Giảm nguy cơ quá tải",
+            "Tăng tuổi thọ thiết bị",
+            "Đảm bảo an toàn gia đình"
+          ],
+          "image_keywords": "electrical safety home security",
+          "icon": "🔒"
+        }
+      ]
+    },
+    {
+      "title": "Các Biện Pháp Tiết Kiệm Điện Hiệu Quả",
+      "layout": "process",
+      "cards": [
+        {
+          "title": "Thay Đổi Thiết Bị",
+          "bullet_points": [
+            "Sử dụng bóng đèn LED",
+            "Chọn thiết bị có nhãn năng lượng",
+            "Máy điều hòa inverter"
+          ],
+          "image_keywords": "LED bulb energy efficient appliances",
+          "icon": "💡"
+        },
+        {
+          "title": "Thay Đổi Thói Quen",
+          "bullet_points": [
+            "Tắt điện khi không dùng",
+            "Rút phích cắm thiết bị",
+            "Sử dụng ánh sáng tự nhiên"
+          ],
+          "image_keywords": "power switch off habits",
+          "icon": "🔄"
+        },
+        {
+          "title": "Bảo Trì Định Kỳ",
+          "bullet_points": [
+            "Vệ sinh máy điều hòa",
+            "Kiểm tra dây điện",
+            "Bảo dưỡng thiết bị"
+          ],
+          "image_keywords": "maintenance repair tools",
+          "icon": "🔧"
+        },
+        {
+          "title": "Giám Sát Tiêu Thụ",
+          "bullet_points": [
+            "Đọc đồng hồ điện định kỳ",
+            "Sử dụng thiết bị đo",
+            "Theo dõi hóa đơn"
+          ],
+          "image_keywords": "electricity meter monitoring chart",
+          "icon": "📊"
+        }
+      ]
+    },
+    {
+      "title": "Mẹo Tiết Kiệm Điện Trong Từng Phòng",
+      "layout": "grid",
+      "cards": [
+        {
+          "title": "Phòng Khách",
+          "bullet_points": [
+            "Điều chỉnh độ sáng TV phù hợp",
+            "Tắt thiết bị khi không xem",
+            "Sử dụng quạt thay điều hòa"
+          ],
+          "image_keywords": "living room TV lighting",
+          "icon": "📺"
+        },
+        {
+          "title": "Phòng Bếp",
+          "bullet_points": [
+            "Sử dụng nồi áp suất",
+            "Tắt bếp trước khi chín",
+            "Không mở tủ lạnh lâu"
+          ],
+          "image_keywords": "kitchen appliances cooking",
+          "icon": "🍳"
+        },
+        {
+          "title": "Phòng Ngủ",
+          "bullet_points": [
+            "Điều hòa 26-28 độ C",
+            "Tắt đèn khi ngủ",
+            "Sử dụng quạt trần"
+          ],
+          "image_keywords": "bedroom air conditioner sleep",
+          "icon": "🛏️"
+        }
+      ]
+    },
+    {
+      "title": "Kết Luận & Cam Kết Hành Động",
+      "layout": "title_only",
+      "subtitle": "Hãy bắt đầu tiết kiệm điện từ hôm nay để tạo ra một tương lai bền vững cho thế hệ mai sau!"
+    }
+  ]
+}

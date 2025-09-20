@@ -1,0 +1,52 @@
+{
+  "title": "Health Webinar Series: Mental Wellness",
+  "theme": "modern-fantasy-blue",
+  "slides": [
+    {
+      "title": "Webinar Topics",
+      "layout": "grid",
+      "cards": [
+        {
+          "title": "Stress Management",
+          "bullet_points": [
+            "Daily techniques",
+            "Mindfulness exercises"
+          ],
+          "image_keywords": "serene meditation scene ethereal forest dawn",
+          "icon": "🧘"
+        },
+        {
+          "title": "Sleep Optimization",
+          "bullet_points": [
+            "Routine building",
+            "Quality improvement"
+          ],
+          "image_keywords": "peaceful bedroom night starry sky view",
+          "icon": "😴"
+        }
+      ]
+    },
+    {
+      "title": "Expert Insights",
+      "layout": "title_only",
+      "subtitle": "Learn from top professionals"
+    },
+    {
+      "title": "Actionable Tips",
+      "layout": "hero",
+      "subtitle": "Implement today",
+      "cards": [
+        {
+          "title": "Daily Practices",
+          "bullet_points": [
+            "Journaling habit",
+            "Breathing exercises",
+            "Social connections"
+          ],
+          "image_keywords": "wellness journal coffee morning light soft",
+          "icon": "📓"
+        }
+      ]
+    }
+  ]
+}

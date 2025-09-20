@@ -1,0 +1,78 @@
+{
+  "title": "Event Microsite: Annual Tech Summit 2025",
+  "theme": "modern-blue",
+  "slides": [
+    {
+      "title": "Welcome to Tech Summit",
+      "layout": "title_only",
+      "subtitle": "Join the innovation revolution!"
+    },
+    {
+      "title": "Event Highlights",
+      "layout": "hero",
+      "subtitle": "What to expect",
+      "cards": [
+        {
+          "title": "Keynote Sessions",
+          "bullet_points": [
+            "Industry leaders speaking",
+            "Latest trends discussed",
+            "Networking opportunities"
+          ],
+          "image_keywords": "tech summit stage keynote",
+          "icon": "🎤"
+        }
+      ]
+    },
+    {
+      "title": "Workshops & Panels",
+      "layout": "hero",
+      "subtitle": "Interactive learning",
+      "cards": [
+        {
+          "title": "Hands-On Sessions",
+          "bullet_points": [
+            "AI workshops",
+            "VR demos",
+            "Panel discussions"
+          ],
+          "image_keywords": "workshop hands-on tech",
+          "icon": "🖥️"
+        }
+      ]
+    },
+    {
+      "title": "Event Details Summary",
+      "layout": "grid",
+      "cards": [
+        {
+          "title": "Date & Venue",
+          "bullet_points": [
+            "Oct 15-17, 2025",
+            "San Francisco Convention Center"
+          ],
+          "image_keywords": "calendar venue map",
+          "icon": "🗓️"
+        },
+        {
+          "title": "Tickets",
+          "bullet_points": [
+            "Early bird discounts",
+            "VIP access available"
+          ],
+          "image_keywords": "tickets purchase",
+          "icon": "🎟️"
+        },
+        {
+          "title": "Sponsors",
+          "bullet_points": [
+            "Google, Microsoft",
+            "Opportunities for more"
+          ],
+          "image_keywords": "sponsors logos",
+          "icon": "🏢"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Tech Product Demo: Smart Home AI Hub",
+  "theme": "modern-cream-gradient",
+  "slides": [
+    {
+      "title": "Product Spotlight",
+      "layout": "hero",
+      "subtitle": "Revolutionize your home",
+      "cards": [
+        {
+          "title": "Features Overview",
+          "bullet_points": [
+            "Voice control",
+            "Energy monitoring",
+            "Security integration"
+          ],
+          "image_keywords": "smart home device sleek modern living room",
+          "icon": "🏠"
+        }
+      ]
+    },
+    {
+      "title": "Setup & Usage",
+      "layout": "process",
+      "cards": [
+        {
+          "title": "Installation",
+          "bullet_points": [
+            "Plug and connect",
+            "App pairing"
+          ],
+          "image_keywords": "device setup guide illustrated steps",
+          "icon": "🔌"
+        },
+        {
+          "title": "Daily Operations",
+          "bullet_points": [
+            "Automate routines",
+            "Customize settings"
+          ],
+          "image_keywords": "AI hub in action family home vibrant",
+          "icon": "🤖"
+        },
+        {
+          "title": "Troubleshooting",
+          "bullet_points": [
+            "Common fixes",
+            "Support access"
+          ],
+          "image_keywords": "tech support chat interface clean",
+          "icon": "🛠️"
+        }
+      ]
+    },
+    {
+      "title": "Ready to Upgrade?",
+      "layout": "title_only",
+      "subtitle": "Experience smart living today!"
+    }
+  ]
+}

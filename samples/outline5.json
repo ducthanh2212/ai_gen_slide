@@ -1,0 +1,80 @@
+{
+  "title": "Marketing Campaign Launch: Summer Vibes Collection",
+  "theme": "modern-gradient-orange",
+  "slides": [
+    {
+      "title": "Campaign Roadmap",
+      "layout": "process",
+      "cards": [
+        {
+          "title": "Ideation",
+          "bullet_points": [
+            "Brainstorm concepts",
+            "Target audience analysis"
+          ],
+          "image_keywords": "creative brainstorming session vibrant",
+          "icon": "💡"
+        },
+        {
+          "title": "Planning",
+          "bullet_points": [
+            "Budget allocation",
+            "Timeline setup"
+          ],
+          "image_keywords": "marketing planner calendar colorful",
+          "icon": "🗓️"
+        },
+        {
+          "title": "Execution Prep",
+          "bullet_points": [
+            "Content creation",
+            "Channel selection"
+          ],
+          "image_keywords": "digital marketing tools setup dynamic",
+          "icon": "📱"
+        }
+      ]
+    },
+    {
+      "title": "Core Messaging",
+      "layout": "hero",
+      "subtitle": "Captivate your audience",
+      "cards": [
+        {
+          "title": "Key Themes",
+          "bullet_points": [
+            "Fresh summer energy",
+            "Inclusive branding",
+            "Call to action strong"
+          ],
+          "image_keywords": "sunny beach landscape with vibrant colors",
+          "icon": "🌞"
+        }
+      ]
+    },
+    {
+      "title": "Performance Metrics",
+      "layout": "grid",
+      "cards": [
+        {
+          "title": "Engagement",
+          "bullet_points": [
+            "Likes/shares target",
+            "Reach goals"
+          ],
+          "image_keywords": "social media analytics dashboard sleek",
+          "icon": "📊"
+        },
+        {
+          "title": "Conversions",
+          "bullet_points": [
+            "Sales uplift",
+            "ROI calculation"
+          ],
+          "image_keywords": "conversion funnel graph modern",
+          "icon": "💰"
+        }
+      ]
+    }
+  ]
+}

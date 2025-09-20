@@ -1,0 +1,68 @@
+{
+  "title": "Annual Financial Report 2025",
+  "theme": "modern-gradient-gray",
+  "slides": [
+    {
+      "title": "Financial Journey",
+      "layout": "process",
+      "cards": [
+        {
+          "title": "Q1 Review",
+          "bullet_points": [
+            "Revenue growth",
+            "Cost controls"
+          ],
+          "image_keywords": "financial chart upward trend sleek",
+          "icon": "📈"
+        },
+        {
+          "title": "Q2-Q3",
+          "bullet_points": [
+            "Investment returns",
+            "Market adjustments"
+          ],
+          "image_keywords": "stock market dashboard modern interface",
+          "icon": "💹"
+        }
+      ]
+    },
+    {
+      "title": "Key Metrics",
+      "layout": "grid",
+      "cards": [
+        {
+          "title": "Profits",
+          "bullet_points": [
+            "Net income rise",
+            "Margin improvements"
+          ],
+          "image_keywords": "profit pie chart colorful data",
+          "icon": "💰"
+        },
+        {
+          "title": "Expenses",
+          "bullet_points": [
+            "Breakdown analysis",
+            "Savings achieved"
+          ],
+          "image_keywords": "expense bar graph professional",
+          "icon": "📉"
+        },
+        {
+          "title": "Forecasts",
+          "bullet_points": [
+            "Future projections",
+            "Risk assessments"
+          ],
+          "image_keywords": "forecast line graph futuristic",
+          "icon": "🔮"
+        }
+      ]
+    },
+    {
+      "title": "Year in Review",
+      "layout": "title_only",
+      "subtitle": "Strong foundation for growth!"
+    }
+  ]
+}

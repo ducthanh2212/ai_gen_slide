@@ -1,0 +1,77 @@
+{
+  "title": "Course Syllabus: Digital Art Mastery",
+  "theme": "modern-wavy-purple",
+  "slides": [
+    {
+      "title": "Course Introduction",
+      "layout": "title_only",
+      "subtitle": "Unlock your creative potential!"
+    },
+    {
+      "title": "Module Breakdown",
+      "layout": "grid",
+      "cards": [
+        {
+          "title": "Foundation",
+          "bullet_points": [
+            "Basic tools",
+            "Color theory"
+          ],
+          "image_keywords": "digital art palette vibrant abstract",
+          "icon": "🎨"
+        },
+        {
+          "title": "Intermediate",
+          "bullet_points": [
+            "Layering techniques",
+            "Composition rules"
+          ],
+          "image_keywords": "art software interface creative workspace",
+          "icon": "🖌️"
+        },
+        {
+          "title": "Advanced",
+          "bullet_points": [
+            "3D modeling",
+            "Animation basics"
+          ],
+          "image_keywords": "3D digital sculpture ethereal glow",
+          "icon": "🖥️"
+        },
+        {
+          "title": "Projects",
+          "bullet_points": [
+            "Portfolio building",
+            "Real-world applications"
+          ],
+          "image_keywords": "art portfolio display gallery style",
+          "icon": "🗂️"
+        }
+      ]
+    },
+    {
+      "title": "Learning Journey",
+      "layout": "process",
+      "cards": [
+        {
+          "title": "Week 1-4",
+          "bullet_points": [
+            "Core skills",
+            "Weekly assignments"
+          ],
+          "image_keywords": "learning path roadmap illustrated",
+          "icon": "📚"
+        },
+        {
+          "title": "Week 5-8",
+          "bullet_points": [
+            "Advanced practice",
+            "Feedback sessions"
+          ],
+          "image_keywords": "student feedback group artistic",
+          "icon": "🔄"
+        }
+      ]
+    }
+  ]
+}

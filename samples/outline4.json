@@ -1,0 +1,83 @@
+{
+  "title": "Sales Presentation: Premium Software Solution",
+  "theme": "modern-red",
+  "slides": [
+    {
+      "title": "Sales Roadmap",
+      "layout": "process",
+      "cards": [
+        {
+          "title": "Identify Needs",
+          "bullet_points": [
+            "Understand client pain points",
+            "Gather requirements"
+          ],
+          "image_keywords": "sales discovery meeting",
+          "icon": "🔍"
+        },
+        {
+          "title": "Present Value",
+          "bullet_points": [
+            "Highlight features",
+            "Show ROI"
+          ],
+          "image_keywords": "value proposition chart",
+          "icon": "📊"
+        }
+      ]
+    },
+    {
+      "title": "Product Features",
+      "layout": "grid",
+      "cards": [
+        {
+          "title": "Core Functionality",
+          "bullet_points": [
+            "Seamless integration",
+            "User-friendly interface",
+            "Scalable architecture"
+          ],
+          "image_keywords": "software dashboard",
+          "icon": "⚙️"
+        },
+        {
+          "title": "Advanced Tools",
+          "bullet_points": [
+            "AI analytics",
+            "Custom reporting",
+            "Security features"
+          ],
+          "image_keywords": "advanced tech tools",
+          "icon": "🛡️"
+        },
+        {
+          "title": "Support Services",
+          "bullet_points": [
+            "24/7 helpdesk",
+            "Training sessions",
+            "Ongoing updates"
+          ],
+          "image_keywords": "customer support team",
+          "icon": "📞"
+        }
+      ]
+    },
+    {
+      "title": "Close the Deal",
+      "layout": "hero",
+      "subtitle": "Ready to transform your business?",
+      "cards": [
+        {
+          "title": "Call to Action",
+          "bullet_points": [
+            "Schedule a demo",
+            "Get custom pricing",
+            "Start your trial"
+          ],
+          "image_keywords": "business handshake deal",
+          "icon": "🤝"
+        }
+      ]
+    }
+  ]
+}

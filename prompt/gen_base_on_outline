@@ -1,0 +1,66 @@
+
+
+You are an expert Python developer. Based on the existing project structure and code from the previous prompt (auto_slide_generator project with FastAPI, python-pptx, Gemini API, etc.), add a new feature and a new API endpoint. The new feature allows users to provide their own outline (as JSON or raw text), specify the desired number of slides, and the system will refine/expand the outline to exactly match that number of slides. It can develop additional ideas (e.g., add sub-bullets or details) without changing the original meaning, and it will randomly select 1-2 samples from the 'samples/' folder to inspire the style (e.g., layout choices, aesthetics) while ensuring consistency.
+
+Do not change the existing code or endpoints—add this as a new, separate feature. Generate the necessary new files or updates to existing ones, with comments explaining the additions.
+
+### New Feature Overview
+- **Endpoint**: POST /generate-from-outline
+  - Input: JSON body with { "outline": str or dict (user's existing outline, e.g., raw text like "Slide 1: Intro\n- Point A\nSlide 2: Details", or JSON similar to existing schema), "num_slides": int (required, the exact number of slides to output), "theme": str (optional, default "modern-blue") }.
+  - Output: JSON { "status": "success", "download_url": str } or error.
+- **Logic Flow**:
+  1. Parse the user's outline: If str (text), convert to JSON using Gemini API (prompt to structure it like existing schema: title, slides with title/layout/cards/bullet_points/image_keywords/icon).
+  2. Refine the outline using AI: Adjust to exactly num_slides (e.g., split long slides, merge short ones, add details to bullets). Expand ideas subtly (e.g., add examples or sub-points) without altering core meaning.
+  3. Inspire with samples: Randomly select 1-2 JSON files from 'samples/' folder, include them in AI prompt for style guidance (e.g., "Match the aesthetic and layout variety from these samples: [sample1 JSON, sample2 JSON]").
+  4. Validate the refined JSON.
+  5. Build PPTX using existing pptx_builder.py logic.
+  6. Save and return download URL.
+- **Key Rules**:
+  - Do not change original meaning: AI prompt must emphasize "expand details without altering core ideas".
+  - Random samples: Use Python's random module to pick from os.listdir('samples/').
+  - Handle cases: If user outline has fewer/more slides than num_slides, AI adjusts intelligently (e.g., add summary slides or condense).
+  - Errors: If outline invalid, return 400 error.
+
+### Updates to Project Structure
+Add or modify files as follows (keep existing intact):
+- **app/main.py**: Add the new endpoint, import new service functions.
+- **app/schemas.py**: Add UserOutlineInput: outline (Union[str, dict]), num_slides (int), theme (str).
+- **app/services/refine_outline.py** (new file): Functions to parse/refine outline with AI, select random samples.
+- **app/services/ai_generator.py**: Update or add helper for refine prompt.
+- **README.md**: Add section for new endpoint, with curl example.
+
+### Detailed Implementation Steps
+1. **Schemas Update (app/schemas.py)**:
+   - New model: class UserOutlineInput(BaseModel): outline: Union[str, dict], num_slides: int = Field(..., ge=1, le=20), theme: str = "modern-blue".
+
+2. **New Service: Refine Outline (app/services/refine_outline.py)**:
+   - Function: parse_and_refine_outline(outline: Union[str, dict], num_slides: int, theme: str) → dict.
+     - If isinstance(outline, str): Use Gemini to convert text to JSON (prompt: "Convert this outline text to structured JSON like our schema: [example schema]. Ensure [num_slides] slides.").
+     - Select random samples: import random, os; samples_dir = 'samples/'; selected = random.sample([f for f in os.listdir(samples_dir) if f.endswith('.json')], k=2); load JSONs.
+     - Refine with AI: Prompt Gemini: "Refine this outline [parsed JSON] to exactly [num_slides] slides. Expand ideas with details/examples without changing original meaning. Inspire layouts/aesthetics from these samples: [sample1, sample2]. Use theme [theme]. Output JSON only."
+     - Return refined outline.
+
+3. **Main API Update (app/main.py)**:
+   - @app.post("/generate-from-outline")
+     async def generate_from_outline(input: UserOutlineInput):
+       refined = parse_and_refine_outline(input.outline, input.num_slides, input.theme)
+       validated = validate_outline(refined)  # From existing validator
+       file_path = build_pptx(refined, input.theme)  # From existing builder
+       download_url = f"/slides/{os.path.basename(file_path)}"  # Or S3
+       return {"status": "success", "download_url": download_url}
+
+4. **AI Generator Update (app/services/ai_generator.py)**:
+   - Add helper: def call_ai_for_refine(prompt: str) → dict: Similar to generate_outline, but for refine.
+
+5. **README.md Update**:
+   - New section: "New Endpoint: /generate-from-outline"
+     - Example: curl -X POST http://localhost:8000/generate-from-outline -H "Content-Type: application/json" -d '{"outline": "Slide 1: Intro - Point A\nSlide 2: Details", "num_slides": 3, "theme": "modern-green"}'
+
+### Best Practices
+- Use async for AI calls.
+- Log random samples selected for debugging.
+- Test: Provide sample text outline, ensure output has exact num_slides, expanded but unchanged meaning.
+- Edge cases: Outline with 0 slides → error; Too long text → truncate intelligently.
+- Aesthetics: Ensure refine prompt emphasizes "beautiful, Gamma-like layouts".
+
+Implement this addition now, generating/updating code file by file.

@@ -1,0 +1,70 @@
+{
+  "title": "Creative Portfolio: Graphic Designer Highlights",
+  "theme": "modern-fantasy-pink",
+  "slides": [
+    {
+      "title": "Portfolio Welcome",
+      "layout": "hero",
+      "subtitle": "Showcasing artistic vision",
+      "cards": [
+        {
+          "title": "My Style",
+          "bullet_points": [
+            "Minimalist designs",
+            "Vibrant colors",
+            "Storytelling focus"
+          ],
+          "image_keywords": "graphic design collage abstract ethereal",
+          "icon": "🖼️"
+        }
+      ]
+    },
+    {
+      "title": "Signature Works",
+      "layout": "title_only",
+      "subtitle": "Explore the collection"
+    },
+    {
+      "title": "Project Gallery",
+      "layout": "grid",
+      "cards": [
+        {
+          "title": "Branding Project",
+          "bullet_points": [
+            "Logo redesign",
+            "Identity kit"
+          ],
+          "image_keywords": "branding mockup elegant packaging",
+          "icon": "🏷️"
+        },
+        {
+          "title": "Illustration Series",
+          "bullet_points": [
+            "Digital art pieces",
+            "Theme exploration"
+          ],
+          "image_keywords": "illustration fantasy scene magical",
+          "icon": "✏️"
+        },
+        {
+          "title": "Web Designs",
+          "bullet_points": [
+            "UI/UX prototypes",
+            "Responsive layouts"
+          ],
+          "image_keywords": "web design wireframe modern screen",
+          "icon": "🌐"
+        },
+        {
+          "title": "Client Testimonials",
+          "bullet_points": [
+            "Positive feedback",
+            "Repeat collaborations"
+          ],
+          "image_keywords": "testimonial quotes stylish background",
+          "icon": "💬"
+        }
+      ]
+    }
+  ]
+}
